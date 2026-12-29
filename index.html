@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Compte confirmé — InstaFocus</title>
+  <title>Compte confirmé — ScrollCap</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -46,7 +46,7 @@
   <div class="card">
     <div class="icon">✓</div>
     <h1 id="title">Adresse e-mail confirmée</h1>
-    <p id="message">Ton compte InstaFocus est maintenant actif. Tu peux retourner sur l'application et te connecter.</p>
+    <p id="message">Ton compte ScrollCap est maintenant actif. Tu peux retourner sur l'application et te connecter.</p>
   </div>
   <script>
     const hash = window.location.hash || "";
@@ -56,7 +56,7 @@
       document.getElementById("title").textContent = "Lien expiré ou invalide";
       document.getElementById("title").classList.add("error");
       document.getElementById("message").textContent =
-        "Ce lien a déjà été utilisé ou a expiré. Retourne sur InstaFocus pour te connecter ou demander un nouveau lien.";
+        "Ce lien a déjà été utilisé ou a expiré. Retourne sur ScrollCap pour te connecter ou demander un nouveau lien.";
     }
   </script>
 </body>
